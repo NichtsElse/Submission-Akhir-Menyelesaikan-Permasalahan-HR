@@ -59,7 +59,7 @@ Berdasarkan analisis data yang telah dibuat, ditemukan beberapa faktor utama yan
 
 Sebagai solusi prediktif, model XGBoost Classifier berhasil dikembangkan dan dievaluasi dengan akurasi yang memadai untuk memprediksi potensi attrition. Model ini telah diekspor menjadi model_hr_attrition.pkl.
 
-### Rekomendasi Action Items (Optional)
+### Rekomendasi Action Items
 
 Berdasarkan hasil analisis, perusahaan disarankan untuk:
 
